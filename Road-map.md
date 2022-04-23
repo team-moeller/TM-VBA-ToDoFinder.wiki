@@ -1,0 +1,13 @@
+# Objectives of this document
+This document is intended to provide an overview of the further development. It's not about listing every single little feature. It's much more about conveying the big picture of the next steps.
+
+# Level 0: Complete the proof of concept
+The first step is to prove that the principle works. This means we can create an addin for the VBA editor. We should have an entry in the addins menu and the form for the addin should behave like a build in tool window.
+
+This eliminates the main risks, and nothing stands in the way of further development.
+
+# Level 1: Simple functionality
+It should be possible to scan the VBA code for the keyword "TODO:" and show all findings in a list view. A double klick on a listview entry should set the cursor in the corresponding line of code.
+
+# Level next: Further enhancements
+We will add some features to make the tool more helpful e.g. customize the ToDo keyword, different kinds of todos and so on.
