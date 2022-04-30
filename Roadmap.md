@@ -9,5 +9,8 @@ This eliminates the main risks, and nothing stands in the way of further develop
 # Level 1: Simple functionality
 It should be possible to scan the VBA code for the keyword "TODO:" and show all findings in a list view. A double klick on a listview entry should set the cursor in the corresponding line of code.
 
+# Level 2: Additional functionality
+We should have a STOP button to stop the search for further to-dos and a progress bar to visualize the process.
+
 # Level next: Further enhancements
 We will add some features to make the tool more helpful e.g. customize the ToDo keyword, different kinds of todos and so on.
